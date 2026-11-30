@@ -213,7 +213,8 @@ pub trait Prompt<C: Command>: Sized {
     }
 
     /// Add a validation step. Filters are evaluated in insertion order. On the first failure the
-    /// error message is printed 'as is' and the prompt re-prompts; later filters are not evaluated.
+    /// error message of the filter is printed 'as is' and the prompt re-prompts; later filters are
+    /// not evaluated.
     ///
     /// It is preferable for the error message to be a one liner for consistent formatting.
     ///
